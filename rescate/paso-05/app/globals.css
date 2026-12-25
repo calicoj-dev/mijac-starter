@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* Los colores de tu junta. Cámbialos aquí y cambian en toda la app. */
+@theme {
+  --color-principal: #0f766e;
+  --color-acento: #f59e0b;
+}
+
+:root { color-scheme: light; }
+body { @apply bg-stone-50 text-lg text-stone-900 antialiased; }
+
+/* Estilos que se repiten. Cualquier clase que agregues en una pantalla les gana. */
+@layer components {
+  .boton { @apply inline-flex items-center justify-center min-h-12 rounded-lg bg-principal px-5 py-3 text-base font-medium text-white hover:opacity-90 disabled:opacity-50; }
+  .boton-claro { @apply inline-flex items-center justify-center rounded-lg min-h-12 border border-stone-300 bg-white px-5 py-3 text-base font-medium hover:bg-stone-100; }
+  .campo { @apply min-h-12 w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-lg focus:border-principal focus:outline-none focus:ring-2 focus:ring-principal/20; }
+  .etiqueta { @apply mb-1 block text-base font-medium text-stone-700; }
+  .tarjeta { @apply rounded-xl border border-stone-200 bg-white p-5 shadow-sm; }
+  .error { @apply rounded-lg bg-red-50 p-3 text-base text-red-800; }
+}
