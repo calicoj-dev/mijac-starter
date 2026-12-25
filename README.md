@@ -7,9 +7,12 @@ Usa solo nombres, datos y documentos inventados.
 
 ## Cómo empezar
 
-1. **Crea tu copia:** pulsa **Use this template** → **Create a new repository** y llámala `mijac-tu-barrio`.
+Para no perder esta página, abre cada enlace en otra pestaña: **Ctrl + clic** (en Mac, **Cmd + clic**).
+
+1. **Crea tu copia:** [pulsa aquí para crear tu repositorio](https://github.com/new?template_owner=calicoj-dev&template_name=mijac-starter) y llámalo `mijac-tu-barrio`.
 2. **Publícala:** en [Vercel](https://vercel.com/new), importa tu copia y pulsa **Deploy**.
 3. **Abre tu enlace.** La app te dice qué paso sigue.
+4. **Más adelante, conecta la base de datos:** crea un proyecto en [Supabase](https://supabase.com/dashboard) y pega sus dos valores en Vercel. La app te muestra dónde.
 
 ## Dónde está cada cosa
 
